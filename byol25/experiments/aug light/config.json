@@ -1,0 +1,23 @@
+{
+  "data": "./data",
+  "epochs": 40,
+  "batch_size": 256,
+  "lr": 0.0003,
+  "weight_decay": 1e-06,
+  "backbone": "resnet18",
+  "pretrained": false,
+  "tau": 0.996,
+  "projection_size": 256,
+  "projection_hidden": 2048,
+  "predictor_hidden": 512,
+  "projector_layers": 2,
+  "predictor_layers": 2,
+  "aug_strength": "light",
+  "image_size": 32,
+  "num_workers": 4,
+  "exp_name": "aug_light_20251208_014112",
+  "out_dir": "./experiments/aug_light_20251208_014112",
+  "device": "cuda",
+  "log_interval": 50,
+  "save_every": 8
+}
